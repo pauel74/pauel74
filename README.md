@@ -1,21 +1,17 @@
 # Hi, I'm Paul :)
 
-I am a beginner programmer currently focusing on learning C++.
-I write my code from scratch and only use AI for debugging or advice.
-
-Currently collaborating with [@mMamuto](https://github.com/mMamuto) on [cppLearningRoadmap](https://github.com/pauel74/cppLearningRoadmap).
-
-[![My Skills](https://skillicons.dev/icons?i=cpp,vscode,git)](https://skillicons.dev)
+I am a beginner programmer currently focusing on learning C++. I write my code from scratch and only use AI for debugging or advice.
 
 ## What I know so far
 
 - Python fundamentals
 - Web development using HTML, CSS, and JavaScript
-- C, C# and C++ basics
+- C, C# and C++ fundamentals
+- Pointers and references
 - Object-oriented programming
 - Linux
 
-[![My Skills](https://skillicons.dev/icons?i=py,c,cs,html,js,css,arch,mint,raspberrypi)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,cpp,c,cs,html,js,css,vscode,git,arch,mint,raspberrypi)](https://skillicons.dev)
 
 ### Design Tools
 
