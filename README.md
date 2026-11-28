@@ -2,6 +2,8 @@
 
 I am a beginner programmer currently focusing on learning C++. I write my code from scratch and only use AI for debugging or advice.
 
+_From 2027, I'll be a dual student at Deutsche Telekom in Bonn, studying computer science!_
+
 ## What I know so far
 
 - Python fundamentals
@@ -9,9 +11,10 @@ I am a beginner programmer currently focusing on learning C++. I write my code f
 - C, C# and C++ fundamentals
 - Pointers and references
 - Object-oriented programming
-- Linux
+- Linux (arch and debian based distros)
+- Expertise in cybersecurity
 
-[![My Skills](https://skillicons.dev/icons?i=py,cpp,c,cs,html,js,css,vscode,git,arch,mint,raspberrypi)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,cpp,c,cs,html,js,css,vscode,vim,git,arch,mint,raspberrypi)](https://skillicons.dev)
 
 ### Design Tools
 
